@@ -1,0 +1,6 @@
+{
+  "name": "The Tie Breaker",
+  "description": "Weigh every decision with structured pros and cons, weighted comparison tables, SWOT analyses, and a balanced verdict.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
