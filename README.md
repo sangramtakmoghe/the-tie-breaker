@@ -1,5 +1,7 @@
 # The Tie Breaker
 
+**Live Demo:** [Try The Tie Breaker](https://the-tie-breaker-7792.ai.studio)
+
 **The Tie Breaker** is a full-stack AI decision assistant built with React, TypeScript, and the Gemini API. It helps turn difficult choices into clear decisions through structured comparisons, SWOT analysis, and follow-up stress testing.
 
 ## Features
